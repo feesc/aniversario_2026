@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aniversário do Felipe</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">Festa do Felipe 🎉</h1>
+      <nav>
+        <ul class="nav">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#informacoes">Informações</a></li>
+          <li><a href="#rsvp">Confirme Presença</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Venha comemorar comigo!</h2>
+      <p>Um dia especial para compartilhar com pessoas incríveis.</p>
+      <a href="#rsvp" class="btn">Confirmar Presença</a>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="sobre">
+    <div class="container">
+      <h2>Sobre a Festa</h2>
+      <p>É meu aniversário e você está convidado(a) para celebrar comigo este momento incrível! Prepare-se para música, comida boa e muita diversão.</p>
+    </div>
+  </section>
+
+  <!-- INFORMAÇÕES -->
+  <section id="informacoes" class="info">
+    <div class="container grid">
+      <div class="card">
+        <h3>📅 Data</h3>
+        <p>26 de Julho</p>
+      </div>
+      <div class="card">
+        <h3>📍 Local</h3>
+        <p>Rua da Alegria, 123 - São Paulo</p>
+      </div>
+      <div class="card">
+        <h3>⏰ Horário</h3>
+        <p>18h até 00h</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTAGEM REGRESSIVA -->
+  <section id="countdown" class="countdown">
+    <div class="container">
+      <h2>Faltam:</h2>
+      <div class="timer">
+        <div><span id="days">00</span><small>Dias</small></div>
+        <div><span id="hours">00</span><small>Horas</small></div>
+        <div><span id="minutes">00</span><small>Minutos</small></div>
+        <div><span id="seconds">00</span><small>Segundos</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM RSVP -->
+  <section id="rsvp" class="rsvp">
+    <div class="container">
+      <h2>Confirme sua Presença</h2>
+      <form>
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu e-mail" required>
+        <button type="submit" class="btn">Confirmar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Festa do Felipe. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
